@@ -1,0 +1,11 @@
+{
+  "name": "belajarnyok-psas-xi",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": { "css": "tailwindcss -i in.css -o www/tailwind.css --minify" },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/cli": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  }
+}
